@@ -95,5 +95,13 @@ module.exports = {
       roleId: "1521208094292574218",
       leadRoleId: "1521525943644983386",
     },
+    {
+      key: "peaky",
+      label: "PEAKY BLINDERS",
+      emoji: "🎩",
+      categoryId: "1522180330428301352",
+      roleId: "1522180749535740006",
+      leadRoleId: "1522181341834383430",
+    },
   ],
 };
